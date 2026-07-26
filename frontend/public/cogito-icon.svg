@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="cogito-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#007AFF"/>
+      <stop offset="100%" stop-color="#5856D6"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="12" fill="url(#cogito-gradient)"/>
+  <text x="20" y="25" text-anchor="middle" fill="white" font-family="Inter,-apple-system,BlinkMacSystemFont,sans-serif" font-size="16" font-weight="700" letter-spacing="-0.5">C</text>
+</svg>
